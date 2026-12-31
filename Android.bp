@@ -4,6 +4,7 @@
 
 soong_namespace {
 	imports: [
+		"device/qcom/common/vendor/telephony",
 	],
 }
 
